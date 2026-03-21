@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main
+  workflow_dispatch:
 
 jobs:
   build:
@@ -20,7 +21,7 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Install dependencies
+      - name: Install npm dependencies
         run: |
           npm install
           npm install -D tailwindcss postcss autoprefixer
@@ -32,7 +33,18 @@ jobs:
           hugo-version: '0.158.0'
           extended: true
 
-      - name: Build
+      - name: Debug - Check files
+        run: |
+          echo "=== Check package.json ==="
+          cat package.json
+          echo "=== Check assets/css/_entry.css ==="
+          cat assets/css/_entry.css
+          echo "=== Check tailwind.config.js ==="
+          cat tailwind.config.js
+          echo "=== Check postcss.config.js ==="
+          cat postcss.config.js
+
+      - name: Build with Hugo
         run: hugo --minify
 
       - name: Deploy
