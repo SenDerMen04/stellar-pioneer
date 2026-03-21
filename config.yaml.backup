@@ -1,0 +1,17 @@
+baseURL: "https://sendermen04.github.io/stellar-pioneer/"
+languageCode: "ru-ru"
+title: "Моделирование гидродинамических процессов"
+theme: "hugoblox"
+enableRobotsTXT: true
+build:
+  writeStats: true
+  useResourceCacheWhen: always
+module:
+  mounts:
+    - source: assets
+      target: assets
+    - source: static
+      target: static
+params:
+  css:
+    tailwind: false
