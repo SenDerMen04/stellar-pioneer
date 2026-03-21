@@ -40,3 +40,5 @@ hugoblox:
       enable: true
   search:
     enable: true
+    css:
+  tailwind: false
