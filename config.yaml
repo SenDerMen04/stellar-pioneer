@@ -6,3 +6,9 @@ enableRobotsTXT: true
 build:
   writeStats: true
   useResourceCacheWhen: always
+module:
+  mounts:
+    - source: assets
+      target: assets
+    - source: static
+      target: static
