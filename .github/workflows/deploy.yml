@@ -19,10 +19,10 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '20'
-          cache: 'npm'
+          # ← УБРАЛ cache: 'npm' — вот в чём была проблема!
 
       - name: Install dependencies
-        run: npm install  # ← ИЗМЕНИЛ: npm ci → npm install
+        run: npm install
 
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
