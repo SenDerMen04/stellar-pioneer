@@ -19,10 +19,9 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '20'
-          # ← УБРАЛ cache: 'npm' — вот в чём была проблема!
 
-      - name: Install dependencies
-        run: npm install
+      - name: Install TailwindCSS globally
+        run: npm install -g tailwindcss @tailwindcss/postcss7-compat postcss
 
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
