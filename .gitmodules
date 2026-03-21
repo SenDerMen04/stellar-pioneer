@@ -1,3 +1,6 @@
 [submodule "themes/hugoblox"]
 	path = themes/hugoblox
 	url = https://github.com/HugoBlox/hugo-blox-builder
+[submodule "themes/theme-documentation"]
+	path = themes/theme-documentation
+	url = https://github.com/author/theme-documentation.git
