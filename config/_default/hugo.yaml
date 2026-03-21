@@ -95,3 +95,7 @@ sitemap:
   _merge: deep
 minify:
   _merge: deep
+params:
+  css:
+    library: ''
+    tailwind: false
