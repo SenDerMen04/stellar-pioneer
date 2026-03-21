@@ -12,3 +12,6 @@ module:
       target: assets
     - source: static
       target: static
+params:
+  css:
+    tailwind: false
