@@ -40,5 +40,9 @@ hugoblox:
       enable: true
   search:
     enable: true
-    css:
+
+
+# Отключаем проблемный CSS
+css:
+  library: ""
   tailwind: false
