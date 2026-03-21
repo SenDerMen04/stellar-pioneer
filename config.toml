@@ -1,0 +1,2 @@
+baseURL = "https://имя-пользователя.github.io/"
+publishDir = "public"
