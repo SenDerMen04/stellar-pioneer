@@ -1,16 +1,22 @@
 ---
-linkTitle: Documentation
-title: Introduction
+linkTitle: Документация
+title: Моделирование гидродинамических процессов
 ---
 
-👋 Welcome to the demo of the Hugo Blox Documentation template!
+Данный раздел содержит материалы по курсовой работе, посвящённой 
+методам вычислительной гидродинамики (CFD).
 
-<!--more-->
+В работе рассматриваются:
+- решеточные газы (LGA)
+- метод решеточных уравнений Больцмана (LBE)
+- кинетический подход к моделированию жидкостей и газов
 
-This site is a demo of the Hugo Blox Documentation theme. For the full documentation on how to use this template, refer to the [Hugo Blox Documentation](https://docs.hugoblox.com/).
-
-## Next
+## Разделы
 
 {{< cards >}}
-  {{< card url="getting-started" title="Get Started" icon="document-text" subtitle="Create your docs in just 5 minutes!" >}}
+  {{< card url="introduction" title="Введение" >}}
+  {{< card url="theory" title="Теоретическая часть" >}}
+  {{< card url="lga" title="Решеточные газы (LGA)" >}}
+  {{< card url="lbe" title="Метод Больцмана (LBE)" >}}
+  {{< card url="conclusion" title="Заключение" >}}
 {{< /cards >}}
