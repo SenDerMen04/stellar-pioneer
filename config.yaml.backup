@@ -15,3 +15,7 @@ module:
 params:
   css:
     tailwind: false
+
+params:
+  css:
+    tailwind: false

@@ -19,3 +19,8 @@ params:
 params:
   css:
     tailwind: false
+
+# Disable TailwindCSS
+params:
+  css:
+    tailwind: false
