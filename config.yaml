@@ -1,0 +1,6 @@
+baseURL: "https://sendermen04.github.io/stellar-pioneer/"
+languageCode: "ru-RU"
+title: "Моделирование гидродинамических процессов"
+theme: hugoblox
+relativeURLs: true
+canonifyURLs: true
